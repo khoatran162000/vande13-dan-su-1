@@ -1,0 +1,422 @@
+[
+  {
+    "ID": 1,
+    "CauHoi": "Thừa kế theo pháp luật là phương thức dịch chuyển di sản được xác định theo hàng thừa kế, điều kiện và trình tự do pháp luật quy định, thay vì hoàn toàn phụ thuộc vào ý chí định đoạt của người chết.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 649 Bộ luật Dân sự 2015 định nghĩa thừa kế theo pháp luật là thừa kế theo hàng thừa kế, điều kiện và trình tự thừa kế do pháp luật quy định. Khác với thừa kế theo di chúc, chủ thể được hưởng và phần được hưởng không được xác định chủ yếu bằng ý chí của người để lại di sản mà theo các tiêu chí luật định. Tuy nhiên, hai phương thức vẫn có thể cùng được áp dụng đối với các phần khác nhau của một khối di sản."
+  },
+  {
+    "ID": 2,
+    "CauHoi": "Một pháp nhân có quan hệ gắn bó lâu dài với người chết có thể trở thành người thừa kế theo pháp luật nếu chứng minh đã chăm sóc người chết như người thân.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người thừa kế theo pháp luật được xác định trong các hàng thừa kế tại Điều 651 và đều là cá nhân có quan hệ hôn nhân, huyết thống hoặc nuôi dưỡng theo luật với người để lại di sản. Pháp nhân chỉ có thể nhận di sản khi được chỉ định trong di chúc hợp pháp, không thể gia nhập hàng thừa kế theo pháp luật chỉ dựa trên việc chăm sóc hoặc gắn bó. Việc chăm sóc có thể làm phát sinh quyền khác nếu có căn cứ, nhưng không tạo tư cách thừa kế theo pháp luật cho pháp nhân."
+  },
+  {
+    "ID": 3,
+    "CauHoi": "Thừa kế theo pháp luật có thể được áp dụng đối với toàn bộ di sản hoặc chỉ đối với một phần di sản, tùy căn cứ phát sinh.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 650 phân biệt các trường hợp áp dụng đối với toàn bộ di sản, như không có di chúc hoặc di chúc hoàn toàn không hợp pháp, và các trường hợp chỉ áp dụng đối với một phần, như phần tài sản không được định đoạt hoặc phần di chúc không có hiệu lực. Vì vậy, trong một vụ việc có thể vừa chia theo di chúc vừa chia theo pháp luật. Cần xác định chính xác phần nào còn hiệu lực theo di chúc trước khi đưa phần còn lại vào cơ chế chia theo pháp luật."
+  },
+  {
+    "ID": 4,
+    "CauHoi": "Nếu người chết có lập di chúc nhưng di chúc bị xác định không hợp pháp toàn bộ, toàn bộ di sản được giải quyết theo thừa kế pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm b khoản 1 Điều 650 quy định thừa kế theo pháp luật được áp dụng khi di chúc không hợp pháp. Khi toàn bộ di chúc không đáp ứng điều kiện về chủ thể, ý chí, nội dung hoặc hình thức và không thể tách phần hợp pháp, ý chí định đoạt trong văn bản không được thực hiện. Sau khi thanh toán nghĩa vụ tài sản, phần di sản còn lại được chia cho những người thuộc hàng thừa kế có quyền hưởng theo Điều 651 và các quy định liên quan."
+  },
+  {
+    "ID": 5,
+    "CauHoi": "Di chúc hợp pháp nhưng chỉ định đoạt một căn nhà sẽ làm toàn bộ những tài sản khác của người chết cũng được chia theo nội dung di chúc đó.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điểm a khoản 2 Điều 650 quy định phần di sản không được định đoạt trong di chúc được chia theo pháp luật. Di chúc chỉ có thể điều chỉnh những tài sản hoặc phần tài sản mà ý chí của người lập đã xác định. Không được tự suy rộng việc để lại căn nhà cho một người thành ý chí để người đó nhận cả tiền gửi, xe hoặc tài sản khác. Các tài sản chưa được định đoạt phải được xác định người hưởng theo hàng thừa kế sau khi thực hiện nghĩa vụ tài sản."
+  },
+  {
+    "ID": 6,
+    "CauHoi": "Phần di sản được định đoạt cho một người chết trước người lập di chúc có thể phải chia theo pháp luật nếu không có căn cứ khác làm phát sinh người nhận thay thế.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm c khoản 1 và điểm b khoản 2 Điều 650 cho phép áp dụng thừa kế theo pháp luật đối với phần liên quan đến người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập. Bộ luật Dân sự không áp dụng thừa kế thế vị cho phần được chỉ định theo di chúc. Vì vậy, con của người được chỉ định không tự động nhận thay, trừ khi chính di chúc có nội dung dự phòng hợp pháp hoặc có căn cứ khác. Phần mất hiệu lực sẽ được đưa vào khối chia theo pháp luật."
+  },
+  {
+    "ID": 7,
+    "CauHoi": "Khi cơ quan hoặc tổ chức được chỉ định hưởng di sản theo di chúc không còn tồn tại tại thời điểm mở thừa kế, phần tài sản dành cho chủ thể đó có thể được chia theo pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm c khoản 1 Điều 650 và Điều 643 quy định cơ quan, tổ chức được chỉ định phải còn tồn tại vào thời điểm mở thừa kế. Nếu chủ thể đã chấm dứt tồn tại và không có căn cứ kế thừa phù hợp, phần di chúc liên quan không có hiệu lực. Khi đó, phần tài sản này thuộc trường hợp áp dụng thừa kế theo pháp luật theo điểm b khoản 2 Điều 650. Việc xử lý phải dựa trên tình trạng pháp lý thực tế của tổ chức tại ngày người lập di chúc chết."
+  },
+  {
+    "ID": 8,
+    "CauHoi": "Người được chỉ định trong di chúc từ chối nhận di sản hợp lệ thì phần họ từ chối luôn thuộc về Nhà nước.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điểm d khoản 1 và điểm c khoản 2 Điều 650 quy định phần di sản liên quan đến người từ chối nhận được giải quyết theo pháp luật, chứ không tự động thuộc Nhà nước. Phần này trước hết được chia cho những người thừa kế theo hàng có quyền hưởng. Chỉ khi không có người thừa kế theo di chúc, theo pháp luật hoặc tất cả đều không có quyền hưởng, từ chối, thì phần tài sản còn lại sau khi thực hiện nghĩa vụ mới thuộc Nhà nước theo Điều 622."
+  },
+  {
+    "ID": 9,
+    "CauHoi": "Một người bị truất quyền hưởng di sản trong di chúc không được nhận phần tài sản sau đó được đưa ra chia theo pháp luật, trừ trường hợp họ thuộc diện được bảo vệ theo Điều 644.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Quyền truất quyền hưởng di sản tại Điều 626 nhằm loại người thừa kế theo pháp luật khỏi việc nhận di sản của người lập di chúc. Điều 651 khoản 3 cũng coi việc bị truất quyền là một căn cứ để chuyển sang hàng sau khi không còn người đủ điều kiện ở hàng trước. Tuy nhiên, Điều 644 bảo vệ vợ, chồng, cha, mẹ, con chưa thành niên và con thành niên không có khả năng lao động ở mức hai phần ba suất, trừ trường hợp từ chối hoặc không có quyền hưởng theo Điều 621."
+  },
+  {
+    "ID": 10,
+    "CauHoi": "Việc một phần di chúc không có hiệu lực không nhất thiết làm phần di sản còn lại cũng phải chia theo pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 643 và Điều 650, nếu phần không có hiệu lực có thể tách khỏi các phần còn lại thì chỉ phần tài sản liên quan được giải quyết theo pháp luật. Phần di chúc hợp pháp, có người nhận còn tồn tại và tài sản còn trong di sản vẫn được thực hiện. Nguyên tắc này bảo tồn tối đa ý chí hợp pháp của người lập di chúc. Chỉ khi nội dung không thể tách rời hoặc toàn bộ di chúc vô hiệu thì phạm vi chia theo pháp luật mới mở rộng đến toàn bộ di sản."
+  },
+  {
+    "ID": 11,
+    "CauHoi": "Hàng thừa kế thứ nhất bao gồm vợ hoặc chồng, cha mẹ đẻ, cha mẹ nuôi, con đẻ và con nuôi của người chết.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm a khoản 1 Điều 651 liệt kê đầy đủ các chủ thể thuộc hàng thứ nhất: vợ, chồng; cha đẻ, mẹ đẻ; cha nuôi, mẹ nuôi; con đẻ, con nuôi. Pháp luật không phân biệt con trai, con gái, con trong giá thú, ngoài giá thú nếu quan hệ cha mẹ con được xác định hợp pháp. Người cùng hàng về nguyên tắc hưởng phần bằng nhau, sau khi loại trừ người chết trước không có thế vị, từ chối, không có quyền hưởng hoặc bị truất quyền."
+  },
+  {
+    "ID": 12,
+    "CauHoi": "Cha dượng đương nhiên thuộc hàng thừa kế thứ nhất của con riêng của vợ chỉ vì đã kết hôn hợp pháp với mẹ của người đó.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 651 không liệt kê cha dượng, mẹ kế trong hàng thứ nhất chỉ dựa trên quan hệ hôn nhân với cha hoặc mẹ của người con. Điều 654 chỉ công nhận quyền thừa kế giữa con riêng và bố dượng, mẹ kế khi họ có quan hệ chăm sóc, nuôi dưỡng nhau như cha con, mẹ con. Vì vậy, phải có chứng cứ về quan hệ thực tế tương ứng; việc đăng ký kết hôn với mẹ của người chết không tự động làm cha dượng trở thành người thừa kế theo pháp luật."
+  },
+  {
+    "ID": 13,
+    "CauHoi": "Ông bà nội, ông bà ngoại thuộc hàng thừa kế thứ hai của cháu.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm b khoản 1 Điều 651 xếp ông nội, bà nội, ông ngoại, bà ngoại vào hàng thừa kế thứ hai. Họ chỉ được hưởng khi không còn ai ở hàng thứ nhất do chết trước hoặc cùng thời điểm mà không có thế vị, không có quyền hưởng, bị truất quyền hoặc từ chối. Việc ông bà đã trực tiếp nuôi cháu không làm họ chuyển lên hàng thứ nhất, trừ khi đồng thời có quan hệ cha nuôi, mẹ nuôi được xác lập hợp pháp."
+  },
+  {
+    "ID": 14,
+    "CauHoi": "Cháu nội, cháu ngoại thuộc hàng thừa kế thứ hai trong trường hợp người chết là ông hoặc bà của họ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm b khoản 1 Điều 651 ghi nhận cháu ruột mà người chết là ông nội, bà nội, ông ngoại hoặc bà ngoại thuộc hàng thứ hai. Quyền hưởng theo hàng thứ hai khác với thừa kế thế vị. Nếu cha hoặc mẹ của cháu là con của người chết đã chết trước hoặc cùng thời điểm, cháu có thể hưởng thế vị ngay khi hàng thứ nhất được chia theo Điều 652. Chỉ khi không có căn cứ thế vị và hàng thứ nhất không còn người hưởng mới xét cháu ở hàng thứ hai."
+  },
+  {
+    "ID": 15,
+    "CauHoi": "Anh, chị, em cùng cha khác mẹ hoặc cùng mẹ khác cha vẫn có thể được xem là anh, chị, em ruột để hưởng thừa kế ở hàng thứ hai.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khái niệm anh, chị, em ruột trong Điều 651 dựa trên quan hệ huyết thống có chung cha hoặc chung mẹ, không bắt buộc phải chung cả cha và mẹ. Vì vậy, anh chị em cùng cha khác mẹ hoặc cùng mẹ khác cha vẫn thuộc hàng thứ hai của nhau nếu quan hệ huyết thống được xác định. Họ chỉ thực tế được hưởng khi không còn người đủ điều kiện ở hàng thứ nhất. Anh chị em nuôi không được liệt kê chỉ vì cùng là con nuôi của một người."
+  },
+  {
+    "ID": 16,
+    "CauHoi": "Vợ của anh ruột người chết thuộc hàng thừa kế thứ hai với tư cách chị dâu.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 651 chỉ ghi nhận anh ruột, chị ruột, em ruột ở hàng thứ hai; không liệt kê anh rể, chị dâu, em dâu hay em rể. Quan hệ hôn nhân gián tiếp với anh, chị, em của người chết không tạo tư cách thừa kế theo pháp luật. Người chị dâu chỉ có thể hưởng nếu được chỉ định trong di chúc hoặc có một căn cứ pháp lý độc lập khác. Việc chăm sóc người chết có thể được xem xét về công sức nhưng không tự tạo hàng thừa kế."
+  },
+  {
+    "ID": 17,
+    "CauHoi": "Cụ nội và cụ ngoại của người chết thuộc hàng thừa kế thứ ba.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm c khoản 1 Điều 651 xếp cụ nội, cụ ngoại vào hàng thừa kế thứ ba. Họ được xét hưởng khi không còn người đủ điều kiện ở cả hàng thứ nhất và hàng thứ hai. Cùng hàng thứ ba, họ hưởng phần bằng nhau với các chủ thể khác trong hàng nếu cùng có quyền hưởng. Việc tuổi cao hoặc phụ thuộc kinh tế không làm thay đổi thứ tự hàng, nhưng có thể ảnh hưởng các quyền khác nếu có căn cứ pháp luật riêng."
+  },
+  {
+    "ID": 18,
+    "CauHoi": "Cô ruột, dì ruột, chú ruột, bác ruột và cậu ruột của người chết thuộc hàng thừa kế thứ ba.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm c khoản 1 Điều 651 liệt kê anh, chị, em ruột của cha hoặc mẹ người chết, gồm cô, dì, chú, bác, cậu ruột, vào hàng thứ ba. Họ không được hưởng nếu còn người đủ điều kiện ở hàng thứ nhất hoặc hàng thứ hai. Quan hệ “ruột” phải được xác định theo huyết thống; vợ hoặc chồng của cô, dì, chú, bác, cậu không tự thuộc hàng thứ ba. Phần của những người cùng hàng được chia đều."
+  },
+  {
+    "ID": 19,
+    "CauHoi": "Cháu gọi người chết là cô, dì, chú, bác hoặc cậu ruột thuộc hàng thừa kế thứ ba.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm c khoản 1 Điều 651 ghi nhận cháu ruột mà người chết là cô, dì, chú, bác, cậu ruột thuộc hàng thứ ba. Đây là quan hệ giữa người chết và con của anh, chị, em ruột của người chết. Chủ thể này chỉ hưởng khi các hàng trước không còn người có quyền hưởng. Cần phân biệt với cháu nội, cháu ngoại của người chết, là hàng thứ hai và còn có thể hưởng thế vị trong một số trường hợp theo Điều 652."
+  },
+  {
+    "ID": 20,
+    "CauHoi": "Những người thuộc hàng thừa kế thứ hai và thứ ba được chia cùng lúc với hàng thứ nhất để bảo đảm mọi người thân đều có phần.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 3 Điều 651 quy định người ở hàng sau chỉ được hưởng nếu không còn ai ở hàng trước do chết, không có quyền hưởng, bị truất quyền hoặc từ chối. Hệ thống hàng thừa kế có tính thứ tự, không chia đồng thời cho tất cả họ hàng. Nếu còn một người ở hàng thứ nhất có quyền hưởng, toàn bộ phần chia theo pháp luật thuộc hàng thứ nhất, trừ phần được hưởng theo cơ chế thế vị cũng được tính trong nhánh của hàng thứ nhất."
+  },
+  {
+    "ID": 21,
+    "CauHoi": "Những người cùng một hàng thừa kế được hưởng phần di sản bằng nhau, trừ trường hợp họ có thỏa thuận hợp pháp khác về phân chia.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 651 xác định suất thừa kế theo pháp luật của những người cùng hàng là bằng nhau. Đây là căn cứ xác định quyền ban đầu của từng người. Sau khi quyền được xác định, những người thừa kế có thể thỏa thuận cách phân chia, người nhận hiện vật hoặc tỷ lệ thực tế khác nếu tự nguyện, không xâm phạm người chưa thành niên, người mất năng lực và quyền của chủ thể khác. Vì vậy, nguyên tắc bằng nhau không cấm thỏa thuận phân chia hợp pháp."
+  },
+  {
+    "ID": 22,
+    "CauHoi": "Con trai trưởng được hưởng suất lớn hơn các con khác khi chia theo pháp luật vì có trách nhiệm thờ cúng tổ tiên.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 651 không phân biệt thứ tự sinh, giới tính, nơi cư trú hay trách nhiệm thờ cúng giữa các con. Con trai trưởng, con gái, con út, con đẻ và con nuôi thuộc cùng hàng thứ nhất và có suất bằng nhau. Việc thờ cúng chỉ có thể ảnh hưởng nếu có di chúc dành phần tài sản thờ cúng hoặc những người thừa kế tự thỏa thuận. Tập quán không được dùng để làm giảm quyền bình đẳng về thừa kế trái quy định pháp luật."
+  },
+  {
+    "ID": 23,
+    "CauHoi": "Một người con sống ở nước ngoài vẫn có quyền hưởng suất bằng những người con khác nếu thuộc cùng hàng và không từ chối, không bị loại khỏi quyền hưởng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nơi cư trú hoặc quốc tịch trong trường hợp thông thường không phải tiêu chí làm thay đổi hàng thừa kế tại Điều 651. Người con ở nước ngoài vẫn là con đẻ hoặc con nuôi hợp pháp và thuộc hàng thứ nhất. Họ có thể ủy quyền thực hiện thủ tục hoặc tuân thủ quy định về quan hệ có yếu tố nước ngoài, nhưng không vì vắng mặt mà mất quyền. Chỉ các căn cứ luật định như chết, từ chối, không có quyền hưởng hoặc bị truất quyền mới ảnh hưởng."
+  },
+  {
+    "ID": 24,
+    "CauHoi": "Người con đã được cha mẹ cho tài sản lớn khi còn sống đương nhiên không còn quyền hưởng thừa kế theo pháp luật của cha mẹ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Việc tặng cho tài sản khi còn sống là một giao dịch độc lập và không phải căn cứ loại khỏi hàng thừa kế tại Điều 651. Nếu cha hoặc mẹ chết không có di chúc truất quyền và người con không thuộc trường hợp Điều 621, không từ chối, họ vẫn được hưởng suất theo pháp luật. Gia đình có thể thỏa thuận tính đến tài sản đã cho khi phân chia, nhưng không được tự động tước quyền chỉ vì người con từng nhận tài sản trước đó."
+  },
+  {
+    "ID": 25,
+    "CauHoi": "Người bị kết án thuộc trường hợp không có quyền hưởng di sản tại Điều 621 được coi là không còn người hưởng ở hàng của mình khi xét chuyển sang hàng thừa kế sau.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 651 liệt kê việc không có quyền hưởng di sản là một trong các căn cứ khiến người ở hàng trước không được tính là người có quyền hưởng. Nếu tất cả người ở hàng trước đều rơi vào các tình trạng luật định và không có trường hợp thế vị phù hợp, hàng sau mới được hưởng. Tuy nhiên, cần lưu ý khoản 2 Điều 621 cho phép người có hành vi bị loại vẫn hưởng theo di chúc nếu người để lại biết hành vi và vẫn cho hưởng; điều đó không làm họ hưởng theo pháp luật."
+  },
+  {
+    "ID": 26,
+    "CauHoi": "Nếu một người duy nhất ở hàng thừa kế thứ nhất từ chối nhận di sản hợp lệ, người ở hàng thứ hai có thể được xét hưởng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 651 quy định hàng sau được hưởng khi không còn ai ở hàng trước do từ chối nhận di sản, cùng với các căn cứ khác. Nếu người duy nhất thuộc hàng thứ nhất đã từ chối đúng Điều 620 và không có người thế vị, hàng thứ hai được mở ra. Phần tài sản không tự động thuộc Nhà nước. Cần kiểm tra việc từ chối có lập thành văn bản, đúng thời điểm và không nhằm trốn tránh nghĩa vụ tài sản của chính người từ chối."
+  },
+  {
+    "ID": 27,
+    "CauHoi": "Nếu một người ở hàng thứ nhất chết trước người để lại di sản nhưng có con đủ điều kiện thế vị, sự kiện đó làm mở hàng thứ hai.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khi người con của người để lại di sản chết trước hoặc cùng thời điểm và có con đủ điều kiện, Điều 652 cho phép cháu hưởng phần mà cha hoặc mẹ mình lẽ ra được hưởng. Nhánh hàng thứ nhất vẫn được duy trì thông qua thế vị, nên không thể vì người trực tiếp chết trước mà chuyển toàn bộ sang hàng thứ hai. Hàng sau chỉ được mở khi không còn ai ở hàng trước và cũng không có chủ thể thế vị thích hợp trong các nhánh được pháp luật công nhận."
+  },
+  {
+    "ID": 28,
+    "CauHoi": "Người đã ly hôn bằng bản án hoặc quyết định có hiệu lực trước ngày người kia chết không còn là vợ hoặc chồng thuộc hàng thừa kế thứ nhất.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tư cách vợ, chồng trong Điều 651 phải tồn tại hợp pháp tại thời điểm mở thừa kế. Khi bản án hoặc quyết định ly hôn đã có hiệu lực trước ngày chết, quan hệ hôn nhân đã chấm dứt nên người cũ không còn thuộc hàng thứ nhất với tư cách vợ hoặc chồng. Họ vẫn có thể nhận tài sản nếu được chỉ định trong di chúc hợp pháp hoặc có quyền tài sản riêng chưa giải quyết, nhưng đó không phải thừa kế theo pháp luật dựa trên hôn nhân."
+  },
+  {
+    "ID": 29,
+    "CauHoi": "Việc vợ chồng đang sống ly thân nhiều năm tự động làm mất quyền thừa kế theo pháp luật của nhau.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ly thân thực tế không tự chấm dứt hôn nhân. Nếu chưa có bản án, quyết định ly hôn có hiệu lực và hôn nhân vẫn hợp pháp, người còn sống vẫn thuộc hàng thừa kế thứ nhất. Điều 655 còn khẳng định ngay cả khi đã chia tài sản chung hoặc đang xin ly hôn nhưng bản án chưa có hiệu lực, họ vẫn được hưởng. Hành vi nghiêm trọng có thể làm phát sinh trường hợp không có quyền hưởng theo Điều 621, nhưng phải đáp ứng điều kiện riêng."
+  },
+  {
+    "ID": 30,
+    "CauHoi": "Con ngoài giá thú đã được xác định quan hệ cha con hợp pháp có quyền thừa kế theo pháp luật như các người con khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 651 sử dụng khái niệm con đẻ mà không phân biệt con sinh trong hay ngoài hôn nhân. Khi quan hệ cha mẹ con được xác định theo pháp luật, người con thuộc hàng thứ nhất và được hưởng suất bằng các con khác. Việc cha mẹ không đăng ký kết hôn không làm mất quyền giữa cha, mẹ và con. Tuy nhiên, người yêu cầu phải có căn cứ chứng minh quan hệ huyết thống hoặc quyết định công nhận nếu có tranh chấp."
+  },
+  {
+    "ID": 31,
+    "CauHoi": "Thừa kế thế vị chỉ phát sinh trong khuôn khổ thừa kế theo pháp luật, không tự áp dụng để thay người được chỉ định trong di chúc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 652 thuộc phần thừa kế theo pháp luật và xác định cháu, chắt hưởng phần mà cha hoặc mẹ họ lẽ ra được hưởng theo pháp luật. Nếu người được ghi tên trong di chúc chết trước, con của họ không tự động thế vị nhận phần di chúc. Phần đó có thể mất hiệu lực và được chia theo pháp luật theo Điều 650, khi ấy người con mới có thể được xem xét thế vị nếu quan hệ và điều kiện của Điều 652 được đáp ứng."
+  },
+  {
+    "ID": 32,
+    "CauHoi": "Cháu được hưởng thế vị khi cha hoặc mẹ của cháu là con của người để lại di sản chết trước hoặc chết cùng thời điểm với người để lại di sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 652 quy định trường hợp con của người để lại di sản chết trước hoặc cùng thời điểm thì cháu được hưởng phần mà cha hoặc mẹ cháu lẽ ra được hưởng nếu còn sống. Đây là sự thay thế theo nhánh huyết thống trực hệ, không phải cháu được thêm một suất độc lập. Nếu có nhiều người cháu cùng một nhánh, họ cùng chia phần của cha hoặc mẹ. Cháu phải còn sống tại thời điểm mở thừa kế hoặc đã thành thai trước và sinh ra còn sống."
+  },
+  {
+    "ID": 33,
+    "CauHoi": "Nếu người con của người để lại di sản còn sống tại thời điểm mở thừa kế nhưng từ chối nhận, các con của người đó được hưởng thế vị.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 652 chỉ quy định thế vị khi cha hoặc mẹ của người thế vị chết trước hoặc chết cùng thời điểm với người để lại di sản. Việc người đó còn sống nhưng từ chối không làm phát sinh thế vị cho con. Khi từ chối hợp lệ, người từ chối không nhận và phần di sản được xử lý theo quy định hàng thừa kế, nhưng con họ không tự động thay vị trí. Mở rộng thế vị sang trường hợp từ chối sẽ trái điều kiện cụ thể của luật."
+  },
+  {
+    "ID": 34,
+    "CauHoi": "Nếu người con còn sống nhưng bị người để lại di sản truất quyền, cháu không đương nhiên được thế vị phần của người con đó.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Thừa kế thế vị theo Điều 652 gắn với sự kiện người con chết trước hoặc cùng thời điểm, không gắn với việc bị truất quyền khi còn sống. Khi người con bị truất quyền trong di chúc, cháu không tự động nhận thay phần theo cơ chế thế vị. Tuy nhiên, nếu có phần di sản được chia theo pháp luật và người con đã chết trước, hoặc cháu được chỉ định trong di chúc, kết quả có thể khác. Cần phân biệt truất quyền với chết trước là hai căn cứ pháp lý riêng."
+  },
+  {
+    "ID": 35,
+    "CauHoi": "Nhiều người cháu cùng thế vị một người con đã chết thì cùng chia phần mà người con đó lẽ ra được hưởng, không phải mỗi cháu nhận một suất hàng thứ nhất.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 652 quy định người thế vị nhận “phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống”. Vì vậy, toàn bộ những người thế vị trong cùng một nhánh chỉ chia một suất của người đã chết. Ví dụ, người chết có hai người con, một người còn sống và một người chết trước để lại ba con; người con còn sống nhận một nửa, ba cháu cùng chia một nửa còn lại. Không được tính thành bốn suất ngang nhau."
+  },
+  {
+    "ID": 36,
+    "CauHoi": "Chắt chỉ có thể hưởng thế vị khi cha hoặc mẹ của chắt, vốn là cháu của người để lại di sản, cũng đã chết trước hoặc cùng thời điểm trong chuỗi thế vị luật định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Phần sau Điều 652 quy định nếu cháu cũng chết trước hoặc cùng thời điểm với người để lại di sản thì chắt được hưởng phần mà cha hoặc mẹ của chắt lẽ ra được hưởng. Điều này đòi hỏi chuỗi huyết thống trực hệ và sự kiện chết trước hoặc cùng thời điểm ở thế hệ trung gian. Chắt không tự động hưởng thế vị chỉ vì là chắt, nếu cha hoặc mẹ của chắt còn sống và có quyền hưởng. Phần của chắt vẫn giới hạn trong nhánh tương ứng."
+  },
+  {
+    "ID": 37,
+    "CauHoi": "Anh ruột chết trước em ruột thì con của người anh được hưởng thế vị di sản của người em.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 652 chỉ áp dụng theo đường thẳng xuống giữa người để lại di sản, con, cháu và chắt. Con của anh ruột có thể thuộc hàng thứ ba của người cô, dì, chú, bác, cậu ruột theo Điều 651, nhưng không hưởng thế vị phần của cha trong quan hệ anh em. Vì vậy, nếu người anh chết trước người em, con của anh chỉ được xem xét theo hàng thừa kế riêng khi các hàng trước không còn, không thay vị trí hàng thứ hai của cha."
+  },
+  {
+    "ID": 38,
+    "CauHoi": "Con nuôi và cha nuôi, mẹ nuôi được thừa kế di sản của nhau như các chủ thể thuộc hàng thứ nhất.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 653 kết hợp điểm a khoản 1 Điều 651 xác nhận con nuôi, cha nuôi, mẹ nuôi được thừa kế của nhau. Quan hệ nuôi con nuôi phải được xác lập hợp pháp theo pháp luật. Con nuôi được hưởng suất hàng thứ nhất ngang với con đẻ và có thể phát sinh thừa kế thế vị theo các quy định được dẫn chiếu. Việc tồn tại quan hệ nuôi dưỡng thực tế nhưng không được pháp luật công nhận phải được xem xét theo căn cứ khác, không mặc nhiên là con nuôi."
+  },
+  {
+    "ID": 39,
+    "CauHoi": "Việc một người được nhận làm con nuôi hợp pháp làm chấm dứt hoàn toàn mọi quyền thừa kế theo pháp luật giữa người đó với cha mẹ đẻ.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 653 quy định con nuôi và cha mẹ nuôi được thừa kế của nhau, đồng thời còn được thừa kế theo Điều 651 và Điều 652. Bộ luật Dân sự không quy định việc làm con nuôi tự động xóa quan hệ thừa kế với cha mẹ đẻ. Vì vậy, một người có thể thuộc hàng thứ nhất của cả cha mẹ đẻ và cha mẹ nuôi nếu các quan hệ được xác định hợp pháp. Cần phân biệt vấn đề này với các quy định chuyên ngành về quyền, nghĩa vụ chăm sóc sau khi được nhận nuôi."
+  },
+  {
+    "ID": 40,
+    "CauHoi": "Con nuôi có thể hưởng thế vị di sản của ông bà nuôi nếu cha nuôi hoặc mẹ nuôi chết trước hoặc cùng thời điểm và các điều kiện của Điều 652 được đáp ứng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 653 quy định con nuôi, cha nuôi, mẹ nuôi còn được thừa kế theo Điều 652. Do đó, khi cha nuôi hoặc mẹ nuôi là con của người để lại di sản và chết trước hoặc cùng thời điểm, con nuôi có thể thế vị trong nhánh đó. Quan hệ nuôi con nuôi phải hợp pháp và người thế vị phải đáp ứng điều kiện tồn tại tại thời điểm mở thừa kế. Phần được hưởng là phần cha hoặc mẹ nuôi lẽ ra được hưởng, không phải suất bổ sung."
+  },
+  {
+    "ID": 41,
+    "CauHoi": "Con riêng và bố dượng hoặc mẹ kế có thể thừa kế di sản của nhau nếu có quan hệ chăm sóc, nuôi dưỡng nhau như cha con, mẹ con.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 654 ghi nhận quyền thừa kế giữa con riêng và bố dượng, mẹ kế khi có quan hệ chăm sóc, nuôi dưỡng nhau như cha con, mẹ con. Đây là điều kiện thực tế phải được chứng minh qua thời gian chung sống, chăm sóc, giáo dục, phụng dưỡng và sự gắn bó tương ứng. Không bắt buộc phải có thủ tục nhận con nuôi nếu áp dụng Điều 654, nhưng chỉ việc kết hôn với cha hoặc mẹ của người con cũng chưa đủ nếu không có quan hệ chăm sóc như luật yêu cầu."
+  },
+  {
+    "ID": 42,
+    "CauHoi": "Con dâu đã trực tiếp phụng dưỡng bố mẹ chồng nhiều năm đương nhiên trở thành người thừa kế theo pháp luật của bố mẹ chồng theo Điều 654.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 654 chỉ điều chỉnh con riêng với bố dượng, mẹ kế, không áp dụng cho quan hệ con dâu, con rể với bố mẹ chồng, bố mẹ vợ. Việc phụng dưỡng có thể được ghi nhận bằng di chúc, thỏa thuận, yêu cầu thanh toán công sức hoặc quyền khác nếu có căn cứ, nhưng không tự đưa con dâu vào hàng thừa kế. Người con dâu chỉ hưởng theo pháp luật nếu đồng thời có một quan hệ khác được Điều 651 công nhận, điều này thông thường không có."
+  },
+  {
+    "ID": 43,
+    "CauHoi": "Vợ chồng đã chia tài sản chung trong thời kỳ hôn nhân vẫn là người thừa kế theo pháp luật của nhau nếu hôn nhân còn tồn tại khi một bên chết.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 655 quy định việc vợ chồng đã chia tài sản chung trong thời kỳ hôn nhân không làm mất quyền thừa kế của bên còn sống. Chia tài sản chỉ thay đổi chế độ sở hữu đối với tài sản, không chấm dứt quan hệ hôn nhân. Khi một bên chết, trước hết xác định tài sản riêng và phần của họ trong tài sản chung còn lại, sau đó người kia vẫn thuộc hàng thứ nhất. Kết quả chỉ khác nếu hôn nhân đã chấm dứt hoặc có căn cứ loại quyền hưởng."
+  },
+  {
+    "ID": 44,
+    "CauHoi": "Người đang xin ly hôn vẫn có quyền thừa kế theo pháp luật của vợ hoặc chồng nếu bản án, quyết định ly hôn chưa có hiệu lực tại thời điểm người kia chết.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 655 quy định vợ, chồng đang xin ly hôn mà chưa được hoặc đã được Tòa án cho ly hôn nhưng bản án, quyết định chưa có hiệu lực thì vẫn được thừa kế. Tư cách hôn nhân chỉ chấm dứt khi quyết định pháp lý có hiệu lực. Việc đã nộp đơn, đã hòa giải không thành hoặc đã có bản án sơ thẩm đang bị kháng cáo chưa đủ loại tư cách hàng thứ nhất. Tuy nhiên, Điều 621 vẫn có thể áp dụng nếu có hành vi nghiêm trọng."
+  },
+  {
+    "ID": 45,
+    "CauHoi": "Người còn sống đã kết hôn với người khác sau khi vợ hoặc chồng cũ chết thì mất phần di sản được hưởng từ người đã chết.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 3 Điều 655 xác định người đang là vợ hoặc chồng tại thời điểm một bên chết vẫn được hưởng di sản, kể cả sau đó đã kết hôn với người khác. Quyền thừa kế phát sinh tại thời điểm mở thừa kế và không bị xóa bởi việc xác lập hôn nhân mới. Người còn sống phải đáp ứng các điều kiện chung, không từ chối và không thuộc trường hợp không có quyền hưởng. Việc tái hôn chỉ ảnh hưởng quan hệ tài sản về sau, không hồi tố làm mất quyền đã phát sinh."
+  },
+  {
+    "ID": 46,
+    "CauHoi": "Sau khi có thông báo về việc mở thừa kế hoặc di chúc được công bố, những người thừa kế có thể họp để thỏa thuận cử người quản lý và người phân chia di sản nếu di chúc không chỉ định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 656 quy định sau khi có thông báo mở thừa kế hoặc di chúc được công bố, những người thừa kế họp để thỏa thuận về người quản lý, người phân chia di sản và cách thức phân chia. Nếu di chúc đã chỉ định thì phải tôn trọng nội dung hợp pháp đó; nếu không, thỏa thuận của những người thừa kế là căn cứ. Cuộc họp giúp quản lý khối tài sản thống nhất, nhưng không làm thay đổi quyền của người vắng mặt nếu họ chưa đồng ý hợp pháp."
+  },
+  {
+    "ID": 47,
+    "CauHoi": "Mọi thỏa thuận của những người thừa kế về quản lý và phân chia di sản phải được lập thành văn bản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 656 yêu cầu mọi thỏa thuận của những người thừa kế phải được lập thành văn bản. Văn bản giúp xác định rõ người tham gia, phần quyền, phương thức nhận tài sản, nghĩa vụ thanh toán và làm căn cứ đăng ký hoặc giải quyết tranh chấp. Đối với bất động sản hoặc tài sản phải đăng ký, văn bản còn phải tuân thủ yêu cầu công chứng, chứng thực theo pháp luật liên quan. Thỏa thuận miệng khó được dùng để thay đổi suất và phân chia một cách an toàn."
+  },
+  {
+    "ID": 48,
+    "CauHoi": "Người phân chia di sản có thể đồng thời là người quản lý di sản nếu được chỉ định hoặc được những người thừa kế thống nhất.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 657 cho phép người phân chia di sản có thể đồng thời là người quản lý. Hai vai trò không bắt buộc tách biệt, miễn người đó được chỉ định trong di chúc hoặc được những người thừa kế thỏa thuận lựa chọn. Người này phải phân chia đúng di chúc hoặc đúng thỏa thuận hợp pháp, không được lợi dụng việc đang giữ tài sản để ưu tiên mình. Việc kiêm nhiệm còn phải bảo đảm minh bạch về danh mục, giá trị và nghĩa vụ đã thanh toán."
+  },
+  {
+    "ID": 49,
+    "CauHoi": "Người phân chia di sản luôn được hưởng thù lao từ khối di sản dù di chúc và những người thừa kế không đề cập.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 657 quy định người phân chia được hưởng thù lao nếu người để lại di sản cho phép trong di chúc hoặc những người thừa kế có thỏa thuận. Không có một mức thù lao mặc định bắt buộc trong mọi trường hợp theo điều này. Người phân chia có thể được thanh toán chi phí hợp lý nếu có căn cứ khác, nhưng không được tự trích phần di sản làm thù lao. Muốn nhận thù lao cần dựa vào ý chí của người chết hoặc sự thống nhất của những người thừa kế."
+  },
+  {
+    "ID": 50,
+    "CauHoi": "Chi phí hợp lý theo tập quán cho việc mai táng được thanh toán trước tiền cấp dưỡng còn thiếu và các khoản nợ thông thường.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 658 xếp chi phí hợp lý theo tập quán cho việc mai táng ở thứ tự thứ nhất. Tiền cấp dưỡng còn thiếu đứng thứ hai, còn các khoản nợ khác đối với cá nhân, pháp nhân đứng thứ tám. Trật tự này có ý nghĩa khi di sản không đủ thanh toán toàn bộ. Chỉ chi phí mai táng hợp lý theo tập quán được ưu tiên; chi tiêu xa hoa, vượt mức không cần thiết không đương nhiên được lấy từ di sản trước quyền của các chủ nợ."
+  },
+  {
+    "ID": 51,
+    "CauHoi": "Tiền cấp dưỡng mà người chết còn thiếu được ưu tiên thanh toán trước chi phí bảo quản di sản.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo Điều 658, tiền cấp dưỡng còn thiếu ở thứ tự thứ hai, còn chi phí bảo quản di sản ở thứ tự thứ ba. Khi di sản hạn chế, phải thanh toán theo thứ tự luật định. Quy định ưu tiên cấp dưỡng nhằm bảo vệ người phụ thuộc có quyền được nuôi dưỡng. Chi phí bảo quản vẫn được thanh toán sau đó trong phạm vi còn lại. Không được tự đổi thứ tự chỉ vì người quản lý đã ứng tiền, trừ khi có căn cứ xử lý khác được pháp luật công nhận."
+  },
+  {
+    "ID": 52,
+    "CauHoi": "Chi phí bảo quản di sản được thanh toán sau tiền công lao động vì người lao động luôn được ưu tiên cao hơn mọi chi phí quản lý tài sản.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 658 xếp chi phí bảo quản di sản ở thứ tự thứ ba, còn tiền công lao động ở thứ tự thứ năm. Chi phí bảo quản cần thiết giúp duy trì giá trị khối tài sản dùng để thanh toán các nghĩa vụ và phân chia, nên được ưu tiên sớm. Tiền trợ cấp cho người sống nương nhờ ở thứ tự thứ tư rồi mới đến tiền công. Khi áp dụng phải xác định đúng bản chất khoản chi, tránh biến khoản chi không cần thiết thành chi phí bảo quản để được ưu tiên."
+  },
+  {
+    "ID": 53,
+    "CauHoi": "Tiền trợ cấp cho người sống nương nhờ được thanh toán trước tiền công lao động chưa trả.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Thứ tự tại Điều 658 đặt tiền trợ cấp cho người sống nương nhờ ở vị trí thứ tư và tiền công lao động ở vị trí thứ năm. Người sống nương nhờ thường phụ thuộc vào người chết và cần được bảo vệ về sinh kế. Tiền công lao động vẫn có ưu tiên cao hơn bồi thường thiệt hại, thuế và nợ thông thường. Nếu di sản không đủ đến một bậc, việc xử lý các khoản cùng thứ tự phải bảo đảm công bằng theo quy định và thỏa thuận hợp pháp."
+  },
+  {
+    "ID": 54,
+    "CauHoi": "Tiền bồi thường thiệt hại do người chết còn phải trả được xếp trước thuế và các khoản phải nộp ngân sách nhà nước.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 658 xếp tiền bồi thường thiệt hại ở thứ tự thứ sáu, còn thuế và các khoản phải nộp khác vào ngân sách nhà nước ở thứ tự thứ bảy. Vì vậy, bồi thường được thanh toán trước trong phạm vi di sản. Sau đó mới đến các khoản nợ đối với cá nhân, pháp nhân ở thứ tám, tiền phạt ở thứ chín và các chi phí khác ở thứ mười. Người quản lý không được ưu tiên chủ nợ quen biết trái với trật tự này."
+  },
+  {
+    "ID": 55,
+    "CauHoi": "Các khoản nợ thông thường đối với cá nhân hoặc pháp nhân được thanh toán trước thuế và nghĩa vụ nộp ngân sách.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo Điều 658, thuế và các khoản phải nộp khác vào ngân sách nhà nước đứng thứ bảy, còn các khoản nợ khác đối với cá nhân, pháp nhân đứng thứ tám. Vì vậy, sau khi thanh toán các khoản ưu tiên trước đó, nghĩa vụ ngân sách được thực hiện trước nợ thông thường. Việc khoản nợ có bảo đảm bằng tài sản phải xem thêm quy định về xử lý tài sản bảo đảm, nhưng trong thứ tự thanh toán di sản chung, không được đảo thứ tự nêu trên."
+  },
+  {
+    "ID": 56,
+    "CauHoi": "Tiền phạt được thanh toán sau các khoản nợ khác đối với cá nhân, pháp nhân và trước các chi phí khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 658 xếp tiền phạt ở thứ tự thứ chín, sau các khoản nợ khác ở thứ tám và trước các chi phí khác ở thứ mười. Tiền phạt có thể là nghĩa vụ tài sản còn tồn tại theo quy định pháp luật, nhưng không được ưu tiên hơn quyền của người lao động, người bị thiệt hại, nghĩa vụ thuế hay chủ nợ thông thường. Chỉ sau khi thanh toán các nghĩa vụ theo thứ tự, phần di sản còn lại mới được chia cho người thừa kế."
+  },
+  {
+    "ID": 57,
+    "CauHoi": "Người thừa kế được phép chia toàn bộ di sản trước rồi mới dùng tài sản riêng để xử lý nghĩa vụ theo thứ tự Điều 658.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Các nghĩa vụ và chi phí phải được thanh toán từ di sản trước khi xác định phần còn lại để chia. Điều 615 giới hạn trách nhiệm trong phạm vi di sản, còn Điều 658 xác định thứ tự thanh toán. Việc chia hết rồi buộc người thừa kế dùng tài sản riêng có thể làm sai phạm vi trách nhiệm và gây khó khăn cho chủ nợ. Nếu di sản đã bị chia, người nhận vẫn phải thực hiện nghĩa vụ trong giới hạn phần đã nhận, nhưng đó là xử lý hậu quả chứ không phải trình tự đúng."
+  },
+  {
+    "ID": 58,
+    "CauHoi": "Khi di sản không đủ thanh toán tất cả nghĩa vụ, thứ tự tại Điều 658 quyết định khoản nào được ưu tiên trước khi người thừa kế nhận phần còn lại.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Ý nghĩa thực tiễn lớn nhất của Điều 658 xuất hiện khi tổng nghĩa vụ vượt hoặc gần bằng giá trị di sản. Các khoản ở thứ tự trước được thanh toán trước, khoản ở sau chỉ được thanh toán từ phần còn lại. Người thừa kế chỉ nhận phần dương sau khi các nghĩa vụ được xử lý. Nếu di sản hết, người thừa kế không phải tự động dùng tài sản riêng trả phần thiếu, trừ khi có thỏa thuận khác hoặc một căn cứ nghĩa vụ độc lập."
+  },
+  {
+    "ID": 59,
+    "CauHoi": "Khi di chúc xác định nhiều người thừa kế nhưng không ghi rõ phần của từng người, phần di sản định đoạt cho họ được chia đều, trừ khi họ có thỏa thuận khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 659 quy định nếu di chúc không xác định rõ phần của từng người thì di sản được chia đều cho những người được chỉ định, trừ khi có thỏa thuận khác. Quy tắc này chỉ áp dụng đối với phạm vi tài sản và nhóm người mà di chúc đã xác định. Nếu di chúc có chỉ dẫn khác có thể suy ra tỷ lệ, cần giải thích ý chí trước. Những người thừa kế sau đó có thể thỏa thuận phương thức nhận khác trên cơ sở quyền được xác định."
+  },
+  {
+    "ID": 60,
+    "CauHoi": "Khi di chúc cho mỗi người một tỷ lệ phần trăm, tỷ lệ được tính trên giá trị khối di sản còn lại tại thời điểm phân chia sau khi thực hiện các nghĩa vụ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 659 quy định khi di chúc chỉ xác định tỷ lệ đối với tổng giá trị khối di sản thì tỷ lệ được tính trên giá trị khối di sản đang còn vào thời điểm phân chia. Giá trị có thể thay đổi do thanh toán nghĩa vụ, hoa lợi, hao hụt hoặc biến động tài sản. Người được hưởng không thể yêu cầu tỷ lệ trên giá trị giả định tại ngày lập di chúc nếu khối tài sản thực tế đã thay đổi hợp pháp. Việc định giá phải khách quan và đúng thời điểm."
+  },
+  {
+    "ID": 61,
+    "CauHoi": "Người được nhận hiện vật theo di chúc được nhận cả hoa lợi, lợi tức phát sinh từ hiện vật và phải chịu phần giá trị giảm sút của hiện vật đến thời điểm phân chia, trừ trường hợp có căn cứ trách nhiệm của người khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 659 gắn hoa lợi, lợi tức và sự giảm giá trị với người được nhận hiện vật. Từ thời điểm mở thừa kế đến lúc chia, tài sản có thể sinh lợi hoặc hao mòn. Người nhận được hưởng lợi ích gắn với vật nhưng cũng chịu giảm sút không do lỗi của chủ thể phải bồi thường. Nếu hiện vật bị tiêu hủy do lỗi của người khác, người thừa kế có quyền yêu cầu bồi thường thiệt hại. Hoa lợi sau mở thừa kế không được chia lại như một di sản độc lập."
+  },
+  {
+    "ID": 62,
+    "CauHoi": "Trong chia thừa kế theo pháp luật, người thừa kế có quyền yêu cầu nhận bằng hiện vật; nếu không thể chia đều thì có thể thỏa thuận định giá và chọn người nhận hiện vật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 660 ưu tiên quyền thỏa thuận và khả năng nhận tài sản bằng hiện vật. Nếu tài sản như căn nhà không thể chia thành các phần mà vẫn giữ nguyên công dụng, những người thừa kế có thể thống nhất giá trị và giao cho một hoặc một số người nhận, người nhận thanh toán chênh lệch cho người khác. Cách này bảo tồn tài sản và quyền sử dụng. Việc một người muốn nhận không tự đủ; cần có thỏa thuận về định giá và chủ thể nhận."
+  },
+  {
+    "ID": 63,
+    "CauHoi": "Nếu những người thừa kế không thỏa thuận được về định giá và người nhận một hiện vật không thể chia, hiện vật được bán để chia.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Câu cuối khoản 2 Điều 660 quy định khi không thỏa thuận được thì hiện vật được bán để chia. Đây là giải pháp sau khi phương án chia bằng hiện vật hoặc giao cho một người nhận không đạt được sự thống nhất. Số tiền thu được được chia theo suất quyền của từng người sau khi trừ chi phí hợp lý. Không có quy tắc đương nhiên ưu tiên con trưởng, người đang giữ tài sản hoặc người trả giá nội bộ nếu các bên không thống nhất."
+  },
+  {
+    "ID": 64,
+    "CauHoi": "Khi có người thừa kế cùng hàng đã thành thai nhưng chưa sinh, việc phân chia phải dành lại một phần bằng suất của người thừa kế khác để bảo vệ quyền của người đó nếu sinh ra còn sống.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 660 yêu cầu dành lại một phần di sản bằng phần của một người thừa kế khác cùng hàng cho người đã thành thai trước thời điểm mở thừa kế nhưng chưa sinh. Nếu sinh ra còn sống, người đó nhận phần đã dành; nếu chết trước khi sinh ra thì phần được chia cho những người thừa kế khác. Quy định tránh việc chia hết tài sản trước khi xác định tư cách của thai nhi và phải kết hợp điều kiện người thừa kế tại Điều 613."
+  },
+  {
+    "ID": 65,
+    "CauHoi": "Người lập di chúc có thể yêu cầu chỉ chia di sản sau một thời hạn nhất định; khi thời hạn đó kết thúc thì di sản mới được chia.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 661 quy định nếu theo ý chí người lập di chúc hoặc theo thỏa thuận của tất cả những người thừa kế, di sản chỉ được phân chia sau một thời hạn nhất định thì việc chia được thực hiện khi hết thời hạn. Đây là hạn chế do ý chí tư hoặc thỏa thuận, khác với hạn chế do Tòa án theo yêu cầu của vợ hoặc chồng. Trong thời gian chưa chia, di sản phải được quản lý, bảo quản và nghĩa vụ tài sản vẫn phải được thực hiện."
+  },
+  {
+    "ID": 66,
+    "CauHoi": "Chỉ cần một người thừa kế đề nghị chưa chia di sản là có thể ràng buộc tất cả người thừa kế khác vô thời hạn.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 661 yêu cầu ý chí của người lập di chúc hoặc sự thỏa thuận của tất cả những người thừa kế về thời hạn chưa chia. Một người không thể đơn phương áp đặt lên những người khác nếu không có di chúc làm căn cứ. Thời hạn cũng phải xác định được, không thể kéo dài vô thời hạn trái quyền yêu cầu chia. Trường hợp vợ hoặc chồng còn sống bị ảnh hưởng nghiêm trọng thì phải yêu cầu Tòa án theo khoản 2 với giới hạn thời gian cụ thể."
+  },
+  {
+    "ID": 67,
+    "CauHoi": "Tòa án có thể hạn chế phân chia di sản tối đa ba năm kể từ thời điểm mở thừa kế nếu việc chia ảnh hưởng nghiêm trọng đến đời sống của vợ hoặc chồng còn sống và gia đình.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 661 cho phép bên vợ hoặc chồng còn sống yêu cầu Tòa án xác định phần của từng người nhưng chưa cho chia trong thời hạn nhất định khi việc chia ảnh hưởng nghiêm trọng đến đời sống của họ và gia đình. Thời hạn ban đầu không quá ba năm kể từ thời điểm mở thừa kế. Tòa án phải xem xét hoàn cảnh thực tế như nơi ở duy nhất, sinh kế, người phụ thuộc, chứ không tự động chấp nhận chỉ vì có yêu cầu."
+  },
+  {
+    "ID": 68,
+    "CauHoi": "Khi hết thời hạn hạn chế do Tòa án xác định, bên vợ hoặc chồng còn sống có thể yêu cầu gia hạn một lần nhưng thời gian gia hạn không quá ba năm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Câu cuối khoản 2 Điều 661 cho phép gia hạn một lần nếu bên còn sống chứng minh việc chia vẫn ảnh hưởng nghiêm trọng đến đời sống của gia đình. Thời hạn gia hạn tối đa ba năm. Đây không phải quyền gia hạn tự động; cần có yêu cầu và quyết định của Tòa án. Sau giới hạn này, không thể tiếp tục dùng cùng cơ chế để trì hoãn vô hạn quyền của những người thừa kế khác, trừ khi họ tự thỏa thuận theo căn cứ hợp pháp."
+  },
+  {
+    "ID": 69,
+    "CauHoi": "Khi xuất hiện người thừa kế mới sau khi di sản đã được chia, nguyên tắc là không chia lại bằng hiện vật; những người đã nhận phải thanh toán giá trị phần của người mới theo tỷ lệ phần đã nhận, trừ thỏa thuận khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 662 nhằm bảo vệ sự ổn định của việc phân chia đã hoàn tất. Người thừa kế mới được nhận khoản tiền tương ứng với phần họ đáng lẽ hưởng tại thời điểm chia. Những người đã nhận cùng đóng góp theo tỷ lệ giá trị phần di sản của mình, trừ khi các bên thỏa thuận cách khác. Không chia lại hiện vật giúp hạn chế đảo lộn quyền sở hữu và giao dịch phát sinh. Tư cách người thừa kế mới phải được chứng minh hợp pháp."
+  },
+  {
+    "ID": 70,
+    "CauHoi": "Người đã nhận di sản nhưng sau đó bị bác bỏ quyền thừa kế phải trả lại di sản hoặc thanh toán giá trị tương đương tại thời điểm chia cho những người thừa kế, trừ khi có thỏa thuận khác.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 2 Điều 662 quy định hậu quả khi một người bị bác bỏ quyền sau khi phân chia. Nếu tài sản còn và có thể hoàn trả, họ phải trả lại; nếu không, phải thanh toán khoản tiền tương đương với giá trị di sản đã hưởng tại thời điểm chia. Khoản hoàn trả được phân bổ cho những người có quyền thừa kế, trừ thỏa thuận khác. Người bị bác bỏ không được viện việc đã tiêu dùng tài sản để giữ lợi ích không có căn cứ."
+  }
+]
